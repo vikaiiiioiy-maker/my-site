@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Книжковий Рай</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            color: #333;
+            background-color: #eaeaea;
+            font-size: 16px;
+        }
+
+        .section-main {
+            background-color: #556b2f;
+            padding-top: 40px;
+            padding-bottom: 120px;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .section-main-logo {
+            width: 160px;
+            height: 120px;
+            font-size: 90px;
+        }
+
+        .section-main-title {
+            margin-top: 40px;
+            margin-bottom: 20px;
+            color: #fff;
+            font-family: 'Lora', serif;
+            font-size: 55px;
+            font-weight: 700;
+        }
+
+        .section-main-subtitle {
+            margin-bottom: 40px;
+            color: #fff;
+            font-size: 22px;
+        }
+
+        .section-main-button {
+            background-color: #8fbc8f;
+            border: none;
+            border-radius: 25px;
+            color: #fff;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 12px 30px;
+            cursor: pointer;
+        }
+
+        .second-section {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 100px 30px;
+        }
+
+        .second-section-img {
+            width: 500px;
+            max-width: 45%;
+            border: 5px solid #556b2f;
+            border-radius: 20px;
+        }
+
+        .second-section-info {
+            margin-left: 30px;
+            max-width: 600px;
+        }
+
+        .section-subtitle {
+            margin-top: 0;
+            margin-bottom: 10px;
+            color: #8fbc8f;
+            font-size: 18px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .section-title {
+            margin-top: 0;
+            margin-bottom: 40px;
+            color: #556b2f;
+            font-size: 32px;
+            font-weight: 700;
+        }
+
+        .second-section-text {
+            margin: 30px;
+            color: #666;
+            font-size: 18px;
+        }
+
+        .second-section-name {
+            color: #556b2f;
+        }
+
+        .second-section-name2 {
+            color: #8fbc8f;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .third-section {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            background-color: #f5f5f5;
+            padding-top: 100px;
+            padding-bottom: 100px;
+        }
+
+        .third-section-books {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-top: 50px;
+        }
+
+        .third-section-book {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            margin: 10px 20px;
+            padding: 15px;
+            width: 210px;
+            background-color: #fff;
+            text-align: center;
+        }
+
+        .book-img {
+            width: 140px;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .book-title {
+            margin-top: 10px;
+            margin-bottom: 5px;
+            color: #556b2f;
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        .book-author {
+            margin-top: 2px;
+            margin-bottom: 2px;
+            color: #666;
+        }
+
+        .book-price {
+            margin: 0;
+            color: #8fbc8f;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .footer {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            background-color: #2f4f4f;
+            padding-top: 100px;
+            padding-bottom: 100px;
+            text-align: center;
+        }
+
+        .footer-title {
+            color: #fff;
+        }
+
+        .footer-text {
+            width: 600px;
+            max-width: 90%;
+            margin-top: 0;
+            margin-bottom: 20px;
+            color: #8fbc8f;
+            font-size: 20px;
+        }
+
+        .footer-text-main {
+            color: #fff;
+        }
+
+        .footer-form {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .form-title {
+            margin-top: 20px;
+            margin-bottom: 10px;
+            color: #fff;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .form-input {
+            width: 400px;
+            max-width: 85%;
+            height: 40px;
+            margin-bottom: 10px;
+            padding: 0 10px;
+            background-color: #2f4f4f;
+            color: #fff;
+            border: 1px solid #fff;
+            border-radius: 8px;
+        }
+
+        .footer-button {
+            margin-top: 30px;
+            padding: 10px 20px;
+            background-color: #8fbc8f;
+            color: #fff;
+            font-weight: 700;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 700px) {
+            .section-main-title {
+                font-size: 38px;
+            }
+
+            .second-section {
+                flex-direction: column;
+                padding: 40px 15px;
+            }
+
+            .second-section-img {
+                max-width: 90%;
+            }
+
+            .second-section-info {
+                margin-left: 0;
+            }
+
+            .second-section-text {
+                margin: 15px 0;
+            }
+
+            .third-section-book {
+                margin: 10px;
+            }
+
+            .footer-text {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="section-main">
+        <div class="section-main-logo">📚</div>
+        <h1 class="section-main-title">Книжковий Рай</h1>
+        <h2 class="section-main-subtitle">Відкрий для себе наступну чудову книгу</h2>
+        <button class="section-main-button" onclick="document.getElementById('books').scrollIntoView()">
+            Дізнатися більше
+        </button>
+    </main>
+
+    <section class="second-section">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=800"
+             alt="Зображення бібліотеки" class="second-section-img">
+
+        <div class="second-section-info">
+            <h3 class="section-subtitle">ЛАСКАВО ПРОСИМО ДО КНИЖКОВОГО РАЮ</h3>
+            <h3 class="section-title">Про нашу бібліотеку</h3>
+            <p class="second-section-text">
+                Ласкаво просимо до нашої бібліотеки, де ви знайдете широкий вибір книг для будь-якого віку та вподобань. Приходьте та насолоджуйтеся читанням у затишній атмосфері.
+            </p>
+            <p class="second-section-name">
+                <span class="second-section-name2">ІВАН ІВАНЕНКО</span> - Засновник Книжкового Раю
+            </p>
+        </div>
+    </section>
+
+    <section class="third-section" id="books">
+        <h3 class="section-subtitle">РЕКОМЕНДОВАНІ КНИГИ</h3>
+        <h3 class="section-title">Наша колекція</h3>
+
+        <div class="third-section-books">
+            <div class="third-section-book">
+                <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500" alt="Книга 1" class="book-img">
+                <h4 class="book-title">Маленький принц</h4>
+                <p class="book-author">Антуан де Сент-Екзюпері</p>
+                <p class="book-price">230 грн</p>
+            </div>
+
+            <div class="third-section-book">
+                <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500" alt="Книга 2" class="book-img">
+                <h4 class="book-title">Гаррі Поттер і філософський камінь</h4>
+                <p class="book-author">Джоан Роулінг</p>
+                <p class="book-price">166 грн</p>
+            </div>
+
+            <div class="third-section-book">
+                <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=500" alt="Книга 3" class="book-img">
+                <h4 class="book-title">Алхімік</h4>
+                <p class="book-author">Пауло Коельйо</p>
+                <p class="book-price">240 грн</p>
+            </div>
+
+            <div class="third-section-book">
+                <img src="https://images.unsplash.com/photo-1513001900722-370f803f498d?w=500" alt="Книга 4" class="book-img">
+                <h4 class="book-title">Вбивство у Східному експресі</h4>
+                <p class="book-author">Агата Крісті</p>
+                <p class="book-price">310 грн</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <h3 class="section-subtitle">КНИЖКОВИЙ РАЙ</h3>
+        <h3 class="section-title footer-title">Приєднуйтесь до нашої спільноти</h3>
+
+        <p class="footer-text">
+            <span class="footer-text-main">Підпишіться на нашу розсилку, щоб отримувати останні новини про новинки, ексклюзивні пропозиції та багато іншого.</span>
+            <br>
+            Для запитів, будь ласка, зв'яжіться з нами за номером (+380) 123-456-789
+        </p>
+
+        <form class="footer-form" onsubmit="event.preventDefault(); alert('Дякуємо за підписку!');">
+            <p class="form-title">Ім'я</p>
+            <input type="text" placeholder="Введіть ваше ім'я" class="form-input" required>
+
+            <p class="form-title">Електронна пошта</p>
+            <input type="email" placeholder="Введіть вашу пошту" class="form-input" required>
+
+            <p class="form-title">Телефон</p>
+            <input type="tel" placeholder="Введіть ваш телефон" class="form-input">
+
+            <button type="submit" class="footer-button">Підписатися</button>
+        </form>
+    </footer>
+
+</body>
+</html>
